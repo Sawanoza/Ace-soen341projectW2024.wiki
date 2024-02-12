@@ -52,7 +52,7 @@ ACE_Sprint1_Meeting2_2/9/2024
 ACE_Sprint1_Meeting3_2/12/2024
 ---
 ### Date & Time
-12/2/2024 2:30-XXXXX
+12/2/2024 2:30-4:00
 
 ### Attendance
 - [x] Mostafa Mohamed
@@ -61,7 +61,7 @@ ACE_Sprint1_Meeting3_2/12/2024
 - [x] Marc-Yves Malchev
 
 ### Minutes
-XXXXX minutes
+90 minutes
 
 ### Discussion
 - Reviewed Sprint 1 to assess achievements and address any challenges faced
