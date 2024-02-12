@@ -32,4 +32,20 @@ Making a PR
 Closes #(issue number)
 ```
 4. Fix any merge conflicts.
-5. At least 1 collaborator has to approve the PR before it gets merged.
+5. At least 1 collaborator has to approve the PR before it gets merged.  
+
+Bugs
+---
+### Handling Bug Reports
+- When creating a bug issue, ensure to describe it properly.
+- Present the bug during meetings.
+
+### Bug Strategies
+Strategy #1: ```Fix it now```
+- if it breaks UX
+- if it breaks web application
+- Immediately added to the current sprint and a person must be assigned to fix it
+
+Strategy #2: ```Fix it later```
+- if it doesn't break UX
+- Doesn't need immediate attention and can be fixed in future sprints
