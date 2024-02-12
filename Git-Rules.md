@@ -37,7 +37,7 @@ Closes #(issue number)
 Bugs
 ---
 ### Handling Bug Reports
-- When creating a bug issue, ensure to describe it properly.
+- When creating a bug issue, ensure to describe it properly and adding the right label.
 - Present the bug during meetings.
 
 ### Bug Strategies
