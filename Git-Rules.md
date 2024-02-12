@@ -25,7 +25,7 @@ Issue #(issue number)
 
 Making a PR
 ---
-1. Go to our main repository page or from the GitHub Desktop application and click on: ```New pull request```.
+1. Go to our main repository page or from the GitHub Desktop application and click on: ```Pull Requests``` > ```New pull request```.
 2. Select your source branch to your destination branch (unless you're doing a PR from ```develop``` to ```master```, you're always going to merge to develop as your destination branch).
 3. Set your PR description using this template:
 ```
