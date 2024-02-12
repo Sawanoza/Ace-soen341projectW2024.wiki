@@ -1,3 +1,5 @@
+- Scheduled meetings **every Friday at 6:00 pm, H813**. Additional meetings can be scheduled, if needed.
+
 ACE_Sprint1_Meeting1_2/2/2024  
 ---
 ### Date & Time
@@ -21,7 +23,7 @@ ACE_Sprint1_Meeting1_2/2/2024
 - Highlight sprint 1 objectives
 - Highlight any immediate training or resources needed
 - Assign initial tasks
-- Schedule recurrent meetings (Every **Friday at 6:00 pm**)
+- Schedule recurrent meetings
 
 ACE_Sprint1_Meeting2_2/9/2024  
 ---
