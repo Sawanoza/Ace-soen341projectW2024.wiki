@@ -1,6 +1,6 @@
 Branches  
 ---
-- ```master```: Production-ready branch. Can only be merged to using the PR model. Only ```develop``` can be merged to ```master```.  
+- ```main```: Production-ready branch. Can only be merged to using the PR model. Only ```develop``` can be merged to ```main```.  
 - ```develop```: Development branch. Can only be merged to using the PR model. Only tasks, user stories, and bug branches can be merged to ```develop```.
 - ```TASK-#```: Task branches. Not all tasks need code to be edited, but if you do, please name it according to the Task number.
 - ```US-#```: Feature branches. Used to develop new features for the project. Please name it according to the User Story number.
@@ -26,7 +26,7 @@ Issue #(issue number)
 Making a PR
 ---
 1. Go to our main repository page or from the GitHub Desktop application and click on: ```Pull Requests``` > ```New Pull Request```.
-2. Select your source branch to your destination branch (unless you're doing a PR from ```develop``` to ```master```, you're always going to merge to develop as your destination branch).
+2. Select your source branch to your destination branch (unless you're doing a PR from ```develop``` to ```main```, you're always going to merge to develop as your destination branch).
 3. Set your PR description using this template:
 ```
 Closes #(issue number)
