@@ -1,0 +1,1 @@
+```Individual Log and Contribution```: https://docs.google.com/spreadsheets/d/1dlx8avnGXFXoLfCGvgwcLQiLq9H2XRJyTXnHt5UNggQ/edit?usp=sharing
