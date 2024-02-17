@@ -70,3 +70,23 @@ ACE_Sprint1_Meeting3_2/12/2024
 - Agreed on documentation for all decisions and discussions for transparency
 - Scheduled regular updates to keep the team aligned and address issues timely
 - Finalizing submission for Sprint 1
+
+ACE_Sprint2_Meeting1_2/16/2024
+---
+###  Date & Time
+16/2/2024, 6:00-8:30 pm
+### Attendance
+*  Mostafa Mohamed
+*  Anass Taoussi
+*  Rachit Bhatia
+*  Marc-Yves Malchev
+### Minutes
+150 minutes
+### Discussion
+* Strategizing for Sprint Two: Outlined our approach to achieve the objectives set for Sprint Two.
+* Feature Implementation: Identified the specific features to be developed during this sprint.
+* Database Design: Agreed on creating three essential tables within the database to support our application's functionality.
+* Task Distribution: Allocated database and API development tasks among team members, ensuring clear responsibilities.
+* Availability Assessment: Reviewed team availability, taking into account the midterm exam schedule, to ensure realistic planning.
+
+
