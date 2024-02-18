@@ -76,10 +76,10 @@ ACE_Sprint2_Meeting1_2/16/2024
 ###  Date & Time
 16/2/2024, 6:00-8:30 pm
 ### Attendance
-*  Mostafa Mohamed
-*  Anass Taoussi
-*  Rachit Bhatia
-*  Marc-Yves Malchev
+- [x] Mostafa Mohamed
+- [x] Anass Taoussi
+- [x] Rachit Bhatia
+- [x] Marc-Yves Malchev
 ### Minutes
 150 minutes
 ### Discussion
