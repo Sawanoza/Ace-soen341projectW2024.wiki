@@ -71,7 +71,7 @@ ACE_Sprint1_Meeting3_2/12/2024
 - Scheduled regular updates to keep the team aligned and address issues timely
 - Finalizing submission for Sprint 1
 
-ACE_Sprint2_Meeting 4_2/16/2024
+ACE_Sprint2_Meeting4_2/16/2024
 ---
 ###  Date & Time
 16/2/2024, 6:00-8:30 pm
