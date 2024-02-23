@@ -89,4 +89,23 @@ ACE_Sprint2_Meeting4_2/16/2024
 * Task Distribution: Allocated database and API development tasks among team members, ensuring clear responsibilities.
 * Availability Assessment: Reviewed team availability, taking into account the midterm exam schedule, to ensure realistic planning.
 
+ACE_Sprint 2_ Meeting 5 _ 2/23/2024
+---
+### Date & Time
+23/2/2024, 11:30 am - 1:00 pm
+
+### Attendance
+
+- [x] Marc-Yves Malchev
+- [x] Mostafa Mohamed
+- [x] Anass Taoussi
+
+### Minutes
+90 minutes
+
+### Discussion
+* We discussed everything related to Nodejs, phpMyAdmin, and SQL workbench.
+* Availability for each of us during the winter break and after it.
+* We covered our work for APIs and the interaction between database and server.
+
 
