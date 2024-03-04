@@ -71,7 +71,7 @@ ACE_Sprint1_Meeting3_2/12/2024
 - Scheduled regular updates to keep the team aligned and address issues timely
 - Finalizing submission for Sprint 1
 
-ACE_Sprint2_Meeting4_2/16/2024
+ACE_Sprint2_Meeting1_2/16/2024
 ---
 ###  Date & Time
 16/2/2024, 6:00-8:30 pm
@@ -89,7 +89,7 @@ ACE_Sprint2_Meeting4_2/16/2024
 * Task Distribution: Allocated database and API development tasks among team members, ensuring clear responsibilities.
 * Availability Assessment: Reviewed team availability, taking into account the midterm exam schedule, to ensure realistic planning.
 
-ACE_Sprint 2_ Meeting 5 _ 2/23/2024
+ACE_Sprint2_Meeting2_2/23/2024
 ---
 ### Date & Time
 23/2/2024, 11:30 am - 1:00 pm
@@ -98,6 +98,7 @@ ACE_Sprint 2_ Meeting 5 _ 2/23/2024
 
 - [x] Marc-Yves Malchev
 - [x] Mostafa Mohamed
+- [ ] Rachit Bhatia
 - [x] Anass Taoussi
 
 ### Minutes
