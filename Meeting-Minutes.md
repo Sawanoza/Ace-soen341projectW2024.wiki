@@ -129,3 +129,31 @@ ACE_Sprint2_Meeting 3 _ 1/3/2024
 * Data Management Analysis: Reviewed the functionality of creating, reading, updating, and deleting data for vehicles, users, and reservations.
 * Database Table Validation: Ensured the successful creation of essential tables within the database.
 * Database-Server Interaction Examination: Verified the seamless communication between the database and server components to ensure optimal data exchange and system performance.
+
+ACE_Sprint2_Meeting 4 _ 8/3/2024
+---
+### Date & Time
+8/3/2024, 6:00 pm - 8:00 pm
+
+### Attendance
+
+- [x] Marc-Yves Malchev
+- [x] Mostafa Mohamed
+- [x] Rachit Bhatia
+- [x] Anass Taoussi
+
+### Minutes
+120 minutes
+
+### Discussion
+* CRUD Functionality Check: Ensured smooth operation of all create, read, update, and delete functions.
+* Database-Server Connection Verification: Confirmed seamless connectivity between the database and server post-finalization.
+* Unit Testing Review: Examined unit testing procedures with an overview of its effectiveness.
+* Minutes Logging Finalization and Sprint Contribution Evaluation: Completed logging of meeting minutes and assessed individual contributions during the sprint.
+* Sprint Three Planning: Discussed future plans and outlined the vision for Sprint Three.
+
+
+
+
+
+
