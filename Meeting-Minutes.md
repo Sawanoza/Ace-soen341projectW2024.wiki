@@ -109,4 +109,23 @@ ACE_Sprint2_Meeting2_2/23/2024
 * Availability for each of us during the winter break and after it.
 * We covered our work for APIs and the interaction between database and server.
 
+ACE_Sprint2_Meeting 3 _ 1/3/2024
+---
+### Date & Time
+1/3/2024, 6:00 pm - 8:00 pm
 
+### Attendance
+
+- [x] Marc-Yves Malchev
+- [x] Mostafa Mohamed
+- [x] Rachit Bhatia
+- [x] Anass Taoussi
+
+### Minutes
+120 minutes
+
+### Discussion
+* Project Progress Assessment: Evaluated the current status of our project and discussed the milestones achieved.
+* Data Management Analysis: Reviewed the functionality of creating, reading, updating, and deleting data for vehicles, users, and reservations.
+* Database Table Validation: Ensured the successful creation of essential tables within the database.
+* Database-Server Interaction Examination: Verified the seamless communication between the database and server components to ensure optimal data exchange and system performance.
