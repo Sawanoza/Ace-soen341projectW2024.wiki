@@ -28,7 +28,7 @@ ACE_Sprint1_Meeting1_2/2/2024
 ACE_Sprint1_Meeting2_2/9/2024  
 ---
 ### Date & Time
-9/2/2024, 6:00-8:30 pm
+2/9/2024, 6:00-8:30 pm
 
 ### Attendance
 - [x] Mostafa Mohamed
@@ -52,7 +52,7 @@ ACE_Sprint1_Meeting2_2/9/2024
 ACE_Sprint1_Meeting3_2/12/2024
 ---
 ### Date & Time
-12/2/2024 2:30-4:00
+2/12/2024 2:30-4:00 pm
 
 ### Attendance
 - [x] Mostafa Mohamed
@@ -74,7 +74,7 @@ ACE_Sprint1_Meeting3_2/12/2024
 ACE_Sprint2_Meeting1_2/16/2024
 ---
 ###  Date & Time
-16/2/2024, 6:00-8:30 pm
+2/16/2024, 6:00-8:30 pm
 ### Attendance
 - [x] Mostafa Mohamed
 - [x] Anass Taoussi
@@ -109,10 +109,10 @@ ACE_Sprint2_Meeting2_2/23/2024
 * Availability for each of us during the winter break and after it.
 * We covered our work for APIs and the interaction between database and server.
 
-ACE_Sprint2_Meeting 3 _ 1/3/2024
+ACE_Sprint2_Meeting3_3/1/2024
 ---
 ### Date & Time
-1/3/2024, 6:00 pm - 8:00 pm
+3/1/2024, 6:00-8:00 pm
 
 ### Attendance
 
@@ -130,10 +130,10 @@ ACE_Sprint2_Meeting 3 _ 1/3/2024
 * Database Table Validation: Ensured the successful creation of essential tables within the database.
 * Database-Server Interaction Examination: Verified the seamless communication between the database and server components to ensure optimal data exchange and system performance.
 
-ACE_Sprint2_Meeting 4 _ 8/3/2024
+ACE_Sprint2_Meeting4_3/8/2024
 ---
 ### Date & Time
-8/3/2024, 6:00 pm - 8:00 pm
+3/8/2024, 6:00 pm-8:00 pm
 
 ### Attendance
 
