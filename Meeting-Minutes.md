@@ -153,6 +153,29 @@ ACE_Sprint2_Meeting4_3/8/2024
 * Sprint Three Planning: Discussed future plans and outlined the vision for Sprint Three.
 
 
+ACE_Sprint 3 _Meeting 1 _ 3/15/2024
+---
+### Date & Time
+3/15/2024, 5:30 pm-7:30 pm
+
+### Attendance
+
+- [x] Marc-Yves Malchev
+- [x] Mostafa Mohamed
+- [ ] Rachit Bhatia
+- [x] Anass Taoussi
+
+### Minutes
+120 minutes
+
+### Discussion
+* We Reviewed Plans for Sprint Three: We discussed our upcoming tasks for Sprint Three, ensuring a clear understanding of the three primary features we intend to develop.
+
+* Debating Implementation for 'Find Branch': We weighed the options for the 'Find Branch' function, considering the use of a mock database versus leveraging Google Maps for more realistic data.
+* Addressing Database Connectivity Issues: We tackled the database connection problems that two of our members encountered, working collaboratively to find and implement a solution.
+* Finalizing Sprint Two with the TA: In our Zoom session with the TA, we successfully presented our Sprint Two outcomes and received feedback on our progress.
+
+
 
 
 
