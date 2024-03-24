@@ -176,6 +176,32 @@ ACE_Sprint 3 _Meeting 1 _ 3/15/2024
 * Finalizing Sprint Two with the TA: In our Zoom session with the TA, we successfully presented our Sprint Two outcomes and received feedback on our progress.
 
 
+ACE_Sprint 3 _Meeting 2 _ 3/22/2024
+---
+### Date & Time
+3/22/2024, 5:30 pm-7:30 pm
+
+### Attendance
+
+- [x] Marc-Yves Malchev
+- [x] Mostafa Mohamed
+- [x] Rachit Bhatia
+- [x] Anass Taoussi
+
+### Minutes
+120 minutes
+
+### Discussion
+
+* Sprint Three Progress Assessment: Assess progress on all active branches within Sprint Three.
+* Check-in/Check-out Review: Thoroughly review the logic and implementation of the Check-in/Check-out system.
+* TA Feedback Review: Discuss and incorporate feedback from the TA regarding previous sprint performance.
+* Team Task Alignment: Ensure all team members understand their responsibilities and are actively contributing to sprint goals.
+
+
+
+
+
 
 
 
