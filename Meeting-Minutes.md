@@ -153,7 +153,7 @@ ACE_Sprint2_Meeting4_3/8/2024
 * Sprint Three Planning: Discussed future plans and outlined the vision for Sprint Three.
 
 
-ACE_Sprint 3 _Meeting 1 _ 3/15/2024
+ACE_Sprint3_Meeting1_3/15/2024
 ---
 ### Date & Time
 3/15/2024, 5:30 pm-7:30 pm
@@ -176,7 +176,7 @@ ACE_Sprint 3 _Meeting 1 _ 3/15/2024
 * Finalizing Sprint Two with the TA: In our Zoom session with the TA, we successfully presented our Sprint Two outcomes and received feedback on our progress.
 
 
-ACE_Sprint 3 _Meeting 2 _ 3/22/2024
+ACE_Sprint3_Meeting2_3/22/2024
 ---
 ### Date & Time
 3/22/2024, 5:30 pm-7:30 pm
