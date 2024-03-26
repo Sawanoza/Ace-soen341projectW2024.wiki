@@ -201,6 +201,26 @@ ACE_Sprint3_Meeting2_3/22/2024
 
 
 
+ACE_Sprint3_Meeting3_3/25/2024
+---
+### Date & Time
+3/25/2024, 7:30 pm- 10:00 pm
+
+### Attendance
+
+- [x] Marc-Yves Malchev
+- [x] Mostafa Mohamed
+- [x] Rachit Bhatia
+- [x] Anass Taoussi
+
+### Minutes
+150 minutes
+
+### Discussion
+
+* We merged all our work from Sprint Three into GitHub, covering actions like Check-in/Check-Out and locating branches.
+* Verified that the code operates as intended according to the guidelines for Sprint Three.
+* Confirmed the accuracy of today's meeting minutes and updated the log of contributions.
 
 
 
