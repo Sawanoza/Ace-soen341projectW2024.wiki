@@ -223,6 +223,26 @@ ACE_Sprint3_Meeting3_3/25/2024
 * Confirmed the accuracy of today's meeting minutes and updated the log of contributions.
 
 
+ACE_Sprint3_Meeting 4 _ 3/29/2024
+---
+### Date & Time
+3/29/2024, 3:15 pm- 4:15 pm
+
+### Attendance
+
+- [x] Marc-Yves Malchev
+- [x] Mostafa Mohamed
+- [x] Rachit Bhatia
+- [x] Anass Taoussi
+
+### Minutes
+60 minutes
+
+### Discussion
+
+* Demonstrating Sprint Three Features to the TA: Present the features developed in Sprint Three to the teaching assistant using our website, showcasing the functionalities and improvements made.
+* Reviewing Documentation: Display and walk through the project documentation, highlighting key points and clarifications to ensure understanding and transparency.
+* Post-Demo Debrief and Planning: Gather as a team after the demonstration to reflect on our achievements and discuss the direction and tasks for Sprint Four, aiming for continuous improvement.
 
 
 ACE_ Sprint4 _ Meeting 1 _4/5/2024
