@@ -225,4 +225,28 @@ ACE_Sprint3_Meeting3_3/25/2024
 
 
 
+ACE_ Sprint4 _ Meeting 1 _4/5/2024
+---
+### Date & Time
+4/5/2024, 6:00 pm- 8:00 pm
+
+### Attendance
+
+- [x] Marc-Yves Malchev
+- [x] Mostafa Mohamed
+- [x] Rachit Bhatia
+- [x] Anass Taoussi
+
+### Minutes
+120 minutes
+
+### Discussion
+
+* Future Directions for Sprint Four: Engage in discussions to delineate the forward path for Sprint Four, focusing on identifying key tasks and objectives.
+* Operational Insights into the Admin Feature: Provide a clear exposition of the functionality of the admin feature, emphasizing its role and effectiveness within the system.
+* Conclusive Strategies for Project Completion: Outline the necessary steps to finalize the project, establishing clear criteria for success and overall objectives to ensure project coherence and excellence.
+
+
+
+
 
