@@ -19,7 +19,7 @@ Usage Guidelines
 ```
 node Backend/app.js
 ```
-2. Naviguate to the specific featuere wanted (temporary):
+2. Navigate to the specific feature wanted (temporary):
 ```
 http://localhost:8800/read_reservations
 http://localhost:8800/read_users
@@ -28,5 +28,5 @@ http://localhost:8800/create_reservations
 http://localhost:8800/create_vehicles
 http://localhost:8800/create_users
 ```
-(read and create pages connected to eachother using buttons,  
+(read and create pages connected to each other using buttons,  
 delete/update functionality added in the read pages)
