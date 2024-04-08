@@ -223,7 +223,7 @@ ACE_Sprint3_Meeting3_3/25/2024
 * Confirmed the accuracy of today's meeting minutes and updated the log of contributions.
 
 
-ACE_Sprint3_Meeting 4 _ 3/29/2024
+ACE_Sprint3_Meeting4_3/29/2024
 ---
 ### Date & Time
 3/29/2024, 3:15 pm- 4:15 pm
@@ -245,7 +245,7 @@ ACE_Sprint3_Meeting 4 _ 3/29/2024
 * Post-Demo Debrief and Planning: Gather as a team after the demonstration to reflect on our achievements and discuss the direction and tasks for Sprint Four, aiming for continuous improvement.
 
 
-ACE_ Sprint4 _ Meeting 1 _4/5/2024
+ACE_Sprint4_Meeting1_4/5/2024
 ---
 ### Date & Time
 4/5/2024, 6:00 pm- 8:00 pm
