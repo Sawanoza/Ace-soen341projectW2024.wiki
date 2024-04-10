@@ -267,6 +267,27 @@ ACE_Sprint4_Meeting1_4/5/2024
 * Conclusive Strategies for Project Completion: Outline the necessary steps to finalize the project, establishing clear criteria for success and overall objectives to ensure project coherence and excellence.
 
 
+ACE_Sprint4_Meeting 2 _4/10/2024
+---
+### Date & Time
+4/10/2024, 6:00 pm- 9:00 pm
+
+### Attendance
+
+- [x] Marc-Yves Malchev
+- [x] Mostafa Mohamed
+- [x] Rachit Bhatia
+- [x] Anass Taoussi
+
+### Minutes
+180 minutes
+
+### Discussion
+
+* Completing all necessary tasks for Sprint Four, including the development and implementation of features.
+* Ensuring our documentation accurately reflects the progress made throughout the four sprints, including meeting minutes and contributions logs.
+* Developing the user interface to integrate seamlessly with the database for each phase and page of the project.
+
 
 
 
