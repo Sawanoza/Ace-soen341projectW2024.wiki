@@ -6,6 +6,16 @@ Branches
 - ```US-#```: Feature branches. Used to develop new features for the project. Please name it according to the User Story number.
 - ```BUG-#```: Used for bug fixing. Please name it according to the Bug number.  
 
+Coding Standards
+---
+To ensure uniformity and efficiency in our development process, adhere to the following coding standards:
+1. Naming: Use descriptive camelCase for variables, functions, and PascalCase for classes. Avoid abbreviations.
+2. Formatting: Maintain consistent indentation (e.g., 4 spaces) and limit line length to 80 characters.
+3. Documentation: Document public methods and classes. Comment on complex logic.
+4. Error Handling: Implement proper error handling with specific messages.
+5. Organization: Group related code within modules or classes. Maintain a clear folder structure.
+6. Testing: Write unit tests for new and existing code covering positive and negative scenarios.
+
 Creating a New Branch  
 ---
 Base all your branches from the ```develop``` branch, to ensure isolation of stable code, encourage experimenting and enforce quality.  
