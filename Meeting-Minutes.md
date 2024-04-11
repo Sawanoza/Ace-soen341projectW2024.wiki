@@ -267,7 +267,7 @@ ACE_Sprint4_Meeting1_4/5/2024
 * Conclusive Strategies for Project Completion: Outline the necessary steps to finalize the project, establishing clear criteria for success and overall objectives to ensure project coherence and excellence.
 
 
-ACE_Sprint4_Meeting 2 _4/10/2024
+ACE_Sprint4_Meeting2_4/10/2024
 ---
 ### Date & Time
 4/10/2024, 6:00 pm- 9:00 pm
