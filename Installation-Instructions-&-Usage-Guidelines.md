@@ -17,16 +17,22 @@ Usage Guidelines
 ---  
 1. Once the dependencies are installed, you can start the application:
 ```
-node Backend/app.js
+cd Backend 
 ```
-2. Navigate to the specific feature wanted (temporary):
 ```
-http://localhost:8800/read_reservations
-http://localhost:8800/read_users
-http://localhost:8800/read_vehicles
-http://localhost:8800/create_reservations
-http://localhost:8800/create_vehicles
-http://localhost:8800/create_users
+node app.js
 ```
-(read and create pages connected to each other using buttons,  
-delete/update functionality added in the read pages)
+2. Open another terminal. Here you will start the Landing Page:
+```
+cd car-rental
+```
+```
+npm install
+```
+```
+npm start
+```
+3. To see the application as a client:
+- Get Started > Enter Information > Sign Up > Sign In
+4. To see the application as an admin:
+- Sign In > Email: admin@admin.com & Password: admin
